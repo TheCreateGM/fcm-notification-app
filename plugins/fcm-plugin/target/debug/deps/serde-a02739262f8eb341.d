@@ -1,0 +1,14 @@
+/home/axogm/Documents/Tauri/fcm-notification-app/plugins/fcm-plugin/target/debug/deps/libserde-a02739262f8eb341.rmeta: /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /home/axogm/Documents/Tauri/fcm-notification-app/plugins/fcm-plugin/target/debug/build/serde-5a0a01a0b055760e/out/private.rs
+
+/home/axogm/Documents/Tauri/fcm-notification-app/plugins/fcm-plugin/target/debug/deps/libserde-a02739262f8eb341.rlib: /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /home/axogm/Documents/Tauri/fcm-notification-app/plugins/fcm-plugin/target/debug/build/serde-5a0a01a0b055760e/out/private.rs
+
+/home/axogm/Documents/Tauri/fcm-notification-app/plugins/fcm-plugin/target/debug/deps/serde-a02739262f8eb341.d: /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /home/axogm/Documents/Tauri/fcm-notification-app/plugins/fcm-plugin/target/debug/build/serde-5a0a01a0b055760e/out/private.rs
+
+/home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs:
+/home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs:
+/home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs:
+/home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs:
+/home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs:
+/home/axogm/Documents/Tauri/fcm-notification-app/plugins/fcm-plugin/target/debug/build/serde-5a0a01a0b055760e/out/private.rs:
+
+# env-dep:OUT_DIR=/home/axogm/Documents/Tauri/fcm-notification-app/plugins/fcm-plugin/target/debug/build/serde-5a0a01a0b055760e/out

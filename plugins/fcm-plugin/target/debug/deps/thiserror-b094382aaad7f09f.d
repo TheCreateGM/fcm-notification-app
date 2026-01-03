@@ -1,0 +1,14 @@
+/home/axogm/Documents/Tauri/fcm-notification-app/plugins/fcm-plugin/target/debug/deps/libthiserror-b094382aaad7f09f.rmeta: /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/lib.rs /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/aserror.rs /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/display.rs /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/var.rs /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/private.rs /home/axogm/Documents/Tauri/fcm-notification-app/plugins/fcm-plugin/target/debug/build/thiserror-19697615f084b9f3/out/private.rs
+
+/home/axogm/Documents/Tauri/fcm-notification-app/plugins/fcm-plugin/target/debug/deps/libthiserror-b094382aaad7f09f.rlib: /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/lib.rs /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/aserror.rs /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/display.rs /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/var.rs /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/private.rs /home/axogm/Documents/Tauri/fcm-notification-app/plugins/fcm-plugin/target/debug/build/thiserror-19697615f084b9f3/out/private.rs
+
+/home/axogm/Documents/Tauri/fcm-notification-app/plugins/fcm-plugin/target/debug/deps/thiserror-b094382aaad7f09f.d: /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/lib.rs /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/aserror.rs /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/display.rs /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/var.rs /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/private.rs /home/axogm/Documents/Tauri/fcm-notification-app/plugins/fcm-plugin/target/debug/build/thiserror-19697615f084b9f3/out/private.rs
+
+/home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/lib.rs:
+/home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/aserror.rs:
+/home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/display.rs:
+/home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/var.rs:
+/home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.17/src/private.rs:
+/home/axogm/Documents/Tauri/fcm-notification-app/plugins/fcm-plugin/target/debug/build/thiserror-19697615f084b9f3/out/private.rs:
+
+# env-dep:OUT_DIR=/home/axogm/Documents/Tauri/fcm-notification-app/plugins/fcm-plugin/target/debug/build/thiserror-19697615f084b9f3/out

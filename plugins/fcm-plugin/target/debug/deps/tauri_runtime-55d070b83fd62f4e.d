@@ -1,0 +1,11 @@
+/home/axogm/Documents/Tauri/fcm-notification-app/plugins/fcm-plugin/target/debug/deps/libtauri_runtime-55d070b83fd62f4e.rmeta: /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-runtime-2.8.0/src/lib.rs /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-runtime-2.8.0/src/dpi.rs /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-runtime-2.8.0/src/monitor.rs /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-runtime-2.8.0/src/webview.rs /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-runtime-2.8.0/src/window.rs
+
+/home/axogm/Documents/Tauri/fcm-notification-app/plugins/fcm-plugin/target/debug/deps/libtauri_runtime-55d070b83fd62f4e.rlib: /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-runtime-2.8.0/src/lib.rs /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-runtime-2.8.0/src/dpi.rs /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-runtime-2.8.0/src/monitor.rs /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-runtime-2.8.0/src/webview.rs /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-runtime-2.8.0/src/window.rs
+
+/home/axogm/Documents/Tauri/fcm-notification-app/plugins/fcm-plugin/target/debug/deps/tauri_runtime-55d070b83fd62f4e.d: /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-runtime-2.8.0/src/lib.rs /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-runtime-2.8.0/src/dpi.rs /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-runtime-2.8.0/src/monitor.rs /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-runtime-2.8.0/src/webview.rs /home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-runtime-2.8.0/src/window.rs
+
+/home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-runtime-2.8.0/src/lib.rs:
+/home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-runtime-2.8.0/src/dpi.rs:
+/home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-runtime-2.8.0/src/monitor.rs:
+/home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-runtime-2.8.0/src/webview.rs:
+/home/axogm/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-runtime-2.8.0/src/window.rs:
